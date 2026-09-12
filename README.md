@@ -23,7 +23,7 @@ Download the latest version from [FPP Github Repository](https://github.com/Falc
 FPP has way more functionality than what can be highlighted here.
 
 ## Where to find information
-- [FPP Manual](https://falconchristmas.github.io/FPP_Manual.pdf)
+- [FPP Manual](https://manual.falconplayer.com)
 - [Development Documentation in Github](https://github.com/FalconChristmas/fpp/blob/master/docs/README.md)
 - [Wiki](http://falconchristmas.com/wiki/index.php/Main_Page)
 
